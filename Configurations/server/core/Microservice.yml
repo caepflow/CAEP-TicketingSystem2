@@ -1,0 +1,38 @@
+id: 0254cc6c-f68c-4898-a51b-f605d38d2ad8
+name: Microservice
+type: service
+description: Microservice
+namespace: Ca.CaepFlow.Service
+target:
+  framework: net
+  version: 9
+disableRequiredKeyword: true
+data:
+  orm: EntityFrameworkCore
+children:
+- id: bd4eb25d-59ee-4f03-992c-2e785bf0348e
+  type: operation
+- id: ff25033c-8267-4f7a-82a9-011e01fa7295
+  type: dto
+- id: 4d18cd23-52cf-4fb0-9ecc-faf99d769075
+  type: data
+interactions:
+- type: database
+  targetId: b80d3fb3-d23d-44d7-9fcb-db5d67f6152f
+  level: container
+- type: gateway
+  targetId: 2dd9f742-e1a4-4c9d-b116-f972a5b82ac7
+  level: container
+mappings:
+- entity: DataEntity
+  contract: DataTransferObject
+- entity: DataEntity
+  contract: DataTransferObject
+  inverse: true
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    container:
+      x: 264.5
+      y: 80.5

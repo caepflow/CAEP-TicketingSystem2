@@ -1,0 +1,12 @@
+id: 6c994d69-3d7a-4546-8edd-4bdb7b8f1764
+name: browse
+type: state
+description: Example of a Browse state for the scenario
+transitions: []
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    code:
+      x: 227.5
+      y: 25

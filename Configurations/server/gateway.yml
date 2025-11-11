@@ -1,0 +1,14 @@
+id: 2dd9f742-e1a4-4c9d-b116-f972a5b82ac7
+name: Gateway
+type: gateway
+description: Gateway
+port: 10000
+services:
+- service: 57d2b238-ee7f-5408-acd4-33bbb80e60bc
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    container:
+      x: 389.5
+      y: 376

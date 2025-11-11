@@ -1,0 +1,15 @@
+id: 7d447534-f86e-4dd9-a37a-3345c0c4c6d2
+name: start
+type: state
+description: Example of a Start state for the scenario
+start: true
+transitions:
+- target: 6c994d69-3d7a-4546-8edd-4bdb7b8f1764
+  name: browse
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    code:
+      x: 7.1136363636363615
+      y: 27.863636363636367

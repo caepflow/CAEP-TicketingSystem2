@@ -1,0 +1,14 @@
+id: bd4eb25d-59ee-4f03-992c-2e785bf0348e
+type: operation
+name: getRestOperation
+description: Example of get operation
+method: http_get
+parameters:
+- name: id
+  type: uuid
+  description: Get of the item to get
+  direction: in
+- name: result
+  type: DataTransferObject
+  description: The retrieved item
+  direction: out
